@@ -1,0 +1,7 @@
+streamlit
+agno
+duckduckgo-search
+beautifulsoup4
+icalendar
+requests
+python-dotenv
